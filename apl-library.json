@@ -1,20 +1,20 @@
 {
-  "name": "abbot",
-  "package": "abbot",
-  "version": "1.0.0",
-  "title": "مكتبة abbot للغة APL",
-  "description": "مكتبة abbot للغة APL. كلمات عربية للغة APL تلف حزمة abbot.",
-  "entry": "abbot_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "abbot"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "abbot"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-abbot"
+ "name": "abbot",
+ "package": "abbot",
+ "version": "1.0.0",
+ "title": "مكتبة abbot للغة APL",
+ "description": "تصميم التجارب المعملية بأسلوب بايزي موجّه بالهدف بأسماء عربية.",
+ "entry": "abbot_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "abbot"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "abbot"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-abbot"
 }
